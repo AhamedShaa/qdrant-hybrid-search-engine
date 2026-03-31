@@ -1,0 +1,31 @@
+# Secrets — never commit
+.env
+
+# Cached HTML (large, re-fetchable with python main.py ingest)
+data/raw_html/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Lock file (optional: commit if you want exact reproducibility)
+requirements.lock
+
+# OS
+.DS_Store
+Thumbs.db
